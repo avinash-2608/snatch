@@ -1,0 +1,46 @@
+project_id = "YOUR_PROJECT_REF"
+
+[api]
+port = 54321
+schemas = ["public", "storage", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+major_version = 15
+
+[realtime]
+enabled = true
+
+[storage]
+enabled = true
+
+[auth]
+site_url = "http://localhost:3000"
+additional_redirect_urls = [
+  "http://localhost:3000",
+  "http://localhost:3001",
+  "exp://localhost:8081",
+  "geooffer://",
+]
+jwt_expiry = 3600
+enable_signup = true
+
+[auth.email]
+enable_confirmations = false
+
+[functions.recommendation-engine]
+verify_jwt = true
+
+[functions.fraud-detect]
+verify_jwt = true
+
+[functions.qr-redeem]
+verify_jwt = true
+
+[functions.payment-process]
+verify_jwt = true
+
+[functions.stripe-webhook]
+verify_jwt = false

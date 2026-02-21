@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root, [data-theme="light"] {
+  --bg-base: #F7F6F3;
+  --bg-surface: #FFFFFF;
+  --bg-sunken: #EEEDE9;
+  --text-primary: #0F0F0E;
+  --text-secondary: #4A4944;
+  --text-muted: #B0AEA7;
+  --border-subtle: rgba(15,15,14,0.07);
+  --brand-amber: #F59E0B;
+  --brand-teal: #0D9488;
+  --brand-rose: #F43F5E;
+  --shadow-sm: 0 2px 8px rgba(15,15,14,0.06);
+  --shadow-md: 0 8px 24px rgba(15,15,14,0.09);
+  --glass-light: rgba(255,255,255,0.70);
+  --glass-border: rgba(255,255,255,0.60);
+}
+
+[data-theme="dark"] {
+  --bg-base: #0C0C0B;
+  --bg-surface: #141413;
+  --bg-sunken: #0A0A09;
+  --text-primary: #F0EFEB;
+  --text-secondary: #A8A69F;
+  --text-muted: #504E49;
+  --border-subtle: rgba(255,255,255,0.05);
+  --brand-amber: #FBBF24;
+  --brand-teal: #14B8A6;
+  --brand-rose: #FB7185;
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.40);
+  --shadow-md: 0 8px 24px rgba(0,0,0,0.50);
+  --glass-light: rgba(255,255,255,0.05);
+  --glass-border: rgba(255,255,255,0.10);
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--bg-base); color: var(--text-primary); font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+.card { background: var(--bg-surface); border: 1px solid var(--border-subtle); box-shadow: var(--shadow-sm); }
+.btn-primary { background: var(--brand-amber); color: white; font-weight: 700; padding: 0.5rem 1rem; border-radius: 0.75rem; }
+.input-field { background: var(--bg-sunken); border: 1px solid var(--border-subtle); padding: 0.75rem 1rem; border-radius: 0.75rem; width: 100%; }
+.skeleton { background: linear-gradient(90deg, var(--bg-sunken) 0%, var(--border-subtle) 50%, var(--bg-sunken) 100%); background-size: 200% 100%; animation: shimmer 1.6s ease-in-out infinite; }
+@keyframes shimmer { 0% { background-position: -200% center; } 100% { background-position: 200% center; } }

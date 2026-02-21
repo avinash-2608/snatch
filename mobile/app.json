@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "GeoOffer",
+    "slug": "geooffer",
+    "version": "1.0.0",
+    "scheme": "geooffer",
+    "plugins": ["expo-router", "expo-location"],
+    "experiments": { "typedRoutes": true }
+  }
+}
